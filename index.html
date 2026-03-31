@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>狗狗年齡換算器 - 吉卜力森林版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>毛孩時光機</h1>
+            <p class="subtitle">輸入狗狗的生日，看看牠現在幾歲了</p>
+            
+            <div class="input-group">
+                <label for="birthdate">狗狗的出生年月日</label>
+                <input type="date" id="birthdate">
+            </div>
+
+            <button onclick="calculateAge()">開始換算</button>
+
+            <div id="result" class="result-area" style="display: none;">
+                <div class="result-item">
+                    <span class="label">狗狗實際年齡：</span>
+                    <span id="dog-age" class="value">--</span>
+                </div>
+                <div class="result-item">
+                    <span class="label">換算人類年齡：</span>
+                    <span id="human-age" class="value">--</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

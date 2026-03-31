@@ -1,0 +1,113 @@
+/* 基礎設定 */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif;
+}
+
+/* 吉卜力風格背景 */
+body {
+    background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), 
+                url('https://images.unsplash.com/photo-1518131359149-837829871fa1?q=80&w=2070&auto=format&fit=crop') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 磨砂玻璃卡片 */
+.container {
+    width: 90%;
+    max-width: 450px;
+}
+
+.card {
+    background: rgba(255, 250, 240, 0.85); /* 奶油色半透明 */
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e8d5b5;
+    text-align: center;
+}
+
+h1 {
+    color: #5d4037;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #8d6e63;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    color: #5d4037;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #d7ccc8;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    box-sizing: border-box;
+    font-size: 1rem;
+    color: #5d4037;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #81c784; /* 草綠色 */
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(129, 199, 132, 0.4);
+}
+
+button:hover {
+    background-color: #66bb6a;
+    transform: translateY(-2px);
+}
+
+/* 結果呈現區 */
+.result-area {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    animation: fadeIn 0.8s ease;
+}
+
+.result-item {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #3e2723;
+}
+
+.value {
+    font-weight: bold;
+    color: #e64a19; /* 溫暖的橘紅色 */
+    font-size: 1.3rem;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
